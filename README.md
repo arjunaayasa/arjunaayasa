@@ -26,6 +26,8 @@ I run [**Arsya Digital Indonesia**](https://arsya.co.id), a small studio in Jaka
 
 ## Open source
 
+- **[LemonFTP](https://github.com/arjunaayasa/lemonftp)**: simply an SFTP/SSH Client with AI BYOK Integrated.
+- **[ALTIS](https://github.com/arjunaayasa/altis)**: Arsya Library Tracking Information System. Compatible migrate from SLiMS.
 - **[SasakLang](https://github.com/arjunaayasa/sasaklang)**: an esoteric programming language whose keywords come from Sasak, the language of Lombok. Interpreter written in Go.
 - **[howisyoursecurity](https://github.com/arjunaayasa/howisyoursecurity)**: a web security scanner that runs automated checks and adds AI-assisted analysis. Python.
 
